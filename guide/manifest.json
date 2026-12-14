@@ -3,44 +3,44 @@
   "videos": {
     "install": {
       "zh": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@6475cb173847b08ef3a39073483bd5a69d20fe25/guide/install-zh.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@074cc91acbea497323b5f26e676509c29483d8dd/guide/install-zh.mp4",
         "duration": 26.6,
         "steps": [
           0,
           3,
           23.5
         ],
-        "rev": 2
+        "rev": 3
       },
       "en": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@57bccc794d8b3ccfd54e94a28b43c404c5809e7e/guide/install-en.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@074cc91acbea497323b5f26e676509c29483d8dd/guide/install-en.mp4",
         "duration": 31.3,
         "steps": [
           0,
           7,
           28
         ],
-        "rev": 2
+        "rev": 3
       },
       "ja": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@f08c3f301b3184cb2ba3947c148471b5d41187bf/guide/install-ja.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@074cc91acbea497323b5f26e676509c29483d8dd/guide/install-ja.mp4",
         "duration": 29.3,
         "steps": [
           0,
           4,
           26
         ],
-        "rev": 1
+        "rev": 2
       },
       "ko": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@f08c3f301b3184cb2ba3947c148471b5d41187bf/guide/install-ko.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@074cc91acbea497323b5f26e676509c29483d8dd/guide/install-ko.mp4",
         "duration": 27.3,
         "steps": [
           0,
           4,
           25
         ],
-        "rev": 1
+        "rev": 2
       }
     },
     "build": {
