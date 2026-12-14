@@ -45,7 +45,7 @@
     },
     "build": {
       "zh": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@dc0a584bfbda03e8d90379b5f99db330b542a51c/guide/build-zh.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@022556cc5500c8670332403ef7716cd1cca0b0b3/guide/build-zh.mp4",
         "duration": 40.2,
         "steps": [
           0,
@@ -57,10 +57,10 @@
           28,
           36
         ],
-        "rev": 2
+        "rev": 3
       },
       "en": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@57bccc794d8b3ccfd54e94a28b43c404c5809e7e/guide/build-en.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@022556cc5500c8670332403ef7716cd1cca0b0b3/guide/build-en.mp4",
         "duration": 47.6,
         "steps": [
           0,
@@ -72,10 +72,10 @@
           37,
           45
         ],
-        "rev": 2
+        "rev": 3
       },
       "ja": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@f08c3f301b3184cb2ba3947c148471b5d41187bf/guide/build-ja.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@022556cc5500c8670332403ef7716cd1cca0b0b3/guide/build-ja.mp4",
         "duration": 45.2,
         "steps": [
           0,
@@ -87,10 +87,10 @@
           34,
           42
         ],
-        "rev": 1
+        "rev": 2
       },
       "ko": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@f08c3f301b3184cb2ba3947c148471b5d41187bf/guide/build-ko.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@022556cc5500c8670332403ef7716cd1cca0b0b3/guide/build-ko.mp4",
         "duration": 38.5,
         "steps": [
           0,
@@ -102,7 +102,7 @@
           32,
           36
         ],
-        "rev": 1
+        "rev": 2
       }
     },
     "auto": {
