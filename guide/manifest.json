@@ -45,19 +45,19 @@
     },
     "build": {
       "zh": {
-        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@022556cc5500c8670332403ef7716cd1cca0b0b3/guide/build-zh.mp4",
-        "duration": 40.2,
+        "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@1186e3dc7f3312224f89e80a55ea9e6971a4d001/guide/build-zh.mp4",
+        "duration": 28.4,
         "steps": [
           0,
-          5,
-          9,
-          14,
-          17,
-          22,
-          28,
-          36
+          0.5,
+          1.5,
+          5.5,
+          7.0,
+          11.5,
+          15.5,
+          26.5
         ],
-        "rev": 3
+        "rev": 4
       },
       "en": {
         "url": "https://cdn.jsdelivr.net/gh/poyu9090/WordWall@022556cc5500c8670332403ef7716cd1cca0b0b3/guide/build-en.mp4",
